@@ -1,6 +1,13 @@
 # Awesome Ollama Models 🦙
 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Auto-Update Ollama Models](https://github.com/theunwindfront/awesome-ollama-models/actions/workflows/update-models.yml/badge.svg)](https://github.com/theunwindfront/awesome-ollama-models/actions/workflows/update-models.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/theunwindfront/awesome-ollama-models?style=flat&logo=github)](https://github.com/theunwindfront/awesome-ollama-models/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/theunwindfront/awesome-ollama-models?style=flat&logo=github)](https://github.com/theunwindfront/awesome-ollama-models/network/members)
+[![Last Commit](https://img.shields.io/github/last-commit/theunwindfront/awesome-ollama-models?style=flat)](https://github.com/theunwindfront/awesome-ollama-models/commits/main)
+[![Views](https://komarev.com/ghpvc/?username=theunwindfront-awesome-ollama-models&label=Views&color=0e75b6&style=flat)](https://github.com/theunwindfront/awesome-ollama-models)
+[![GitHub Issues](https://img.shields.io/github/issues/theunwindfront/awesome-ollama-models?style=flat)](https://github.com/theunwindfront/awesome-ollama-models/issues)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/theunwindfront/awesome-ollama-models/pulls)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **A curated, auto-updated directory of all [Ollama](https://ollama.com/library) LLM models organized by category and real-world use case — synced daily from `ollama.com`.**
@@ -100,29 +107,10 @@ _Last synced: `2026-12-03 08:42 UTC` — **274** total models indexed across **1
 
 ---
 
-## How Auto-Sync Works
-
-- **Source:** [`https://ollama.com/library`](https://ollama.com/library)
-- **Scraper:** [`scripts/scrape_ollama.py`](scripts/scrape_ollama.py) (zero external dependencies — pure Python 3 standard library)
-- **Schedule:** GitHub Actions workflow [`.github/workflows/update-models.yml`](.github/workflows/update-models.yml) runs **every day at 00:00 UTC** (and can be triggered manually via `workflow_dispatch`).
-- **Output:** Updates [`data/models.json`](data/models.json), every `categories/<category>/README.md`, and the summary tables in this root `README.md`.
-
-### Run Locally
-
-```bash
-python3 scripts/scrape_ollama.py
-```
-
----
-
-## Suggested Repository Metadata (for GitHub)
-
-- **Repository Name:** `awesome-ollama-models`
-- **Description:** `A curated, auto-updated directory of all Ollama LLM models organized by category and real-world use case — synced daily from ollama.com.`
-- **Topics:** `ollama`, `llm`, `awesome-list`, `local-llm`, `open-source-ai`, `ai-models`, `self-hosted`, `generative-ai`
-
----
-
 ## License
 
 This project is licensed under the [MIT License](LICENSE). Model weights and individual model licenses belong to their respective creators on [ollama.com](https://ollama.com/library).
+
+---
+
+<p align="center"><b>If this helped you, consider giving it a ⭐</b></p>
