@@ -4,7 +4,7 @@
 
 - **Typical Use Cases:** Voice assistants, audio transcription/analysis, and multimodal speech tasks.
 - **Models in this category:** **9**
-- **Last Synced:** `2026-12-07 06:59 UTC`
+- **Last Synced:** `2026-12-07 07:01 UTC`
 - **Back to:** [Main Directory](../../README.md)
 
 ---

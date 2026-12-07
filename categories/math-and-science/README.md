@@ -4,7 +4,7 @@
 
 - **Typical Use Cases:** Symbolic math, homework/research assistance, data analysis, and scientific Q&A.
 - **Models in this category:** **17**
-- **Last Synced:** `2026-12-07 06:59 UTC`
+- **Last Synced:** `2026-12-07 07:01 UTC`
 - **Back to:** [Main Directory](../../README.md)
 
 ---

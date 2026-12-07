@@ -4,7 +4,7 @@
 
 - **Typical Use Cases:** Vector databases, semantic search, document retrieval, similarity matching, and RAG pipelines.
 - **Models in this category:** **14**
-- **Last Synced:** `2026-12-07 06:59 UTC`
+- **Last Synced:** `2026-12-07 07:01 UTC`
 - **Back to:** [Main Directory](../../README.md)
 
 ---

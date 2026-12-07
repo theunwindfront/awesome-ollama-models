@@ -31,7 +31,7 @@ ollama run llama3.1
 ## Categories (Folder-Wise)
 
 <!-- AUTO-GENERATED:CATEGORIES:START -->
-_Last synced: `2026-12-07 06:59 UTC` — **278** total models indexed across **10** categories._
+_Last synced: `2026-12-07 07:01 UTC` — **278** total models indexed across **10** categories._
 
 | Category | Models | Best For |
 | :--- | ---: | :--- |

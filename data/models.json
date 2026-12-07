@@ -1,6 +1,6 @@
 {
   "source": "https://ollama.com/library",
-  "updated_at": "2026-12-07 06:59 UTC",
+  "updated_at": "2026-12-07 07:01 UTC",
   "total_models": 278,
   "categories": {
     "general-chat": 137,
@@ -4084,8 +4084,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "515.6K",
-      "pulls_num": 515600,
+      "pulls": "515.8K",
+      "pulls_num": 515799,
       "tags_count": 7,
       "updated_relative": "3 days ago",
       "updated_at": "Dec 3, 2026 11:46 PM UTC",
@@ -5843,8 +5843,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "16.4K",
-      "pulls_num": 16400,
+      "pulls": "16.5K",
+      "pulls_num": 16500,
       "tags_count": 1,
       "updated_relative": "2 months ago",
       "updated_at": "Sep 22, 2026 4:00 PM UTC",
@@ -5909,7 +5909,7 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "7,961",
+      "pulls": "7,962",
       "pulls_num": 0,
       "tags_count": 1,
       "updated_relative": "5 days ago",
@@ -5932,7 +5932,7 @@
         "4b",
         "8b"
       ],
-      "pulls": "6,214",
+      "pulls": "6,215",
       "pulls_num": 0,
       "tags_count": 7,
       "updated_relative": "3 days ago",
@@ -5952,7 +5952,7 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "3,974",
+      "pulls": "3,975",
       "pulls_num": 0,
       "tags_count": 1,
       "updated_relative": "5 days ago",

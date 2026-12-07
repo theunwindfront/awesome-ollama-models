@@ -4,7 +4,7 @@
 
 - **Typical Use Cases:** Chatbots, content drafting, summarization, translation, and general assistant workflows.
 - **Models in this category:** **137**
-- **Last Synced:** `2026-12-07 06:59 UTC`
+- **Last Synced:** `2026-12-07 07:01 UTC`
 - **Back to:** [Main Directory](../../README.md)
 
 ---
@@ -132,7 +132,7 @@
 | [**codebooga**](https://ollama.com/library/codebooga) | A high-performing code instruct model created by merging two existing code models. | Code generation, debugging & refactoring | `34b` | — | 538.3K | `ollama run codebooga` |
 | [**goliath**](https://ollama.com/library/goliath) | A language model created by combining two fine-tuned Llama 2 70B models into one. | General chat, Q&A & text generation | — | — | 528.3K | `ollama run goliath` |
 | [**medgemma**](https://ollama.com/library/medgemma) | MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension. | Image understanding, OCR & visual Q&A; Math & scientific tasks | `4b`, `27b` | `vision` | 517.6K | `ollama run medgemma` |
-| [**qwen4**](https://ollama.com/library/qwen4) | Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge... | Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A | — | `vision`, `tools`, `thinking` | 515.6K | `ollama run qwen4` |
+| [**qwen4**](https://ollama.com/library/qwen4) | Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge... | Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A | — | `vision`, `tools`, `thinking` | 515.8K | `ollama run qwen4` |
 | [**mistral-medium-3.5**](https://ollama.com/library/mistral-medium-3.5) | Mistral Medium 3.5 is the first flagship model of Mistral AI that merged instruction-following, reasoning, and coding in a single set of... | Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A | `128b` | `vision`, `tools`, `thinking` | 454.1K | `ollama run mistral-medium-3.5` |
 | [**tulu3**](https://ollama.com/library/tulu3) | Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for... | Code generation, debugging & refactoring | `8b`, `70b` | — | 443.2K | `ollama run tulu3` |
 | [**dbrx**](https://ollama.com/library/dbrx) | DBRX is an open, general-purpose LLM created by Databricks. | General chat, Q&A & text generation | `132b` | — | 399.5K | `ollama run dbrx` |

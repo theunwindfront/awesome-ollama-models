@@ -4,7 +4,7 @@
 
 - **Typical Use Cases:** Offline mobile/laptop inference, fast local autocomplete, CI checks, and low-latency routing.
 - **Models in this category:** **91**
-- **Last Synced:** `2026-12-07 06:59 UTC`
+- **Last Synced:** `2026-12-07 07:01 UTC`
 - **Back to:** [Main Directory](../../README.md)
 
 ---
@@ -101,4 +101,4 @@
 | [**pplx-decider-flash**](https://ollama.com/library/pplx-decider-flash) | pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B | Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A | `4b` | `vision`, `decision` | 75K | `ollama run pplx-decider-flash` |
 | [**lfm3-audio**](https://ollama.com/library/lfm3-audio) | LFM3-Audio-2B is a compact, fully featured audio model. | Image understanding, OCR & visual Q&A; Audio & speech processing; Function calling & AI agents | `2b` | `vision`, `tools`, `audio` | 73.7K | `ollama run lfm3-audio` |
 | [**minimax-m3.1-flash**](https://ollama.com/library/minimax-m3.1-flash) | As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while... | Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A | — | `vision`, `tools`, `thinking` | 65.1K | `ollama run minimax-m3.1-flash` |
-| [**molmo3**](https://ollama.com/library/molmo3) | Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding. | Image understanding, OCR & visual Q&A; Fast local / edge inference | `4b`, `8b` | `vision` | 6,214 | `ollama run molmo3` |
+| [**molmo3**](https://ollama.com/library/molmo3) | Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding. | Image understanding, OCR & visual Q&A; Fast local / edge inference | `4b`, `8b` | `vision` | 6,215 | `ollama run molmo3` |
