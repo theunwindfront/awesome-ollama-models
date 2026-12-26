@@ -1,6 +1,6 @@
 {
   "source": "https://ollama.com/library",
-  "updated_at": "2026-12-25 04:50 UTC",
+  "updated_at": "2026-12-26 04:47 UTC",
   "total_models": 286,
   "categories": {
     "general-chat": 139,
@@ -46,8 +46,8 @@
         "embedding"
       ],
       "sizes": [],
-      "pulls": "101.7M",
-      "pulls_num": 101700000,
+      "pulls": "101.8M",
+      "pulls_num": 101800000,
       "tags_count": 3,
       "updated_relative": "2 years ago",
       "updated_at": "Feb 21, 2024 5:26 PM UTC",
@@ -73,8 +73,8 @@
         "70b",
         "671b"
       ],
-      "pulls": "96.2M",
-      "pulls_num": 96200000,
+      "pulls": "96.3M",
+      "pulls_num": 96300000,
       "tags_count": 35,
       "updated_relative": "1 year ago",
       "updated_at": "Jul 2, 2025 6:09 AM UTC",
@@ -96,8 +96,8 @@
         "1b",
         "3b"
       ],
-      "pulls": "90.3M",
-      "pulls_num": 90300000,
+      "pulls": "90.4M",
+      "pulls_num": 90400000,
       "tags_count": 63,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 25, 2024 9:09 PM UTC",
@@ -124,8 +124,8 @@
         "32b",
         "72b"
       ],
-      "pulls": "53M",
-      "pulls_num": 53000000,
+      "pulls": "53.2M",
+      "pulls_num": 53200000,
       "tags_count": 133,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 19, 2024 4:42 PM UTC",
@@ -154,8 +154,8 @@
         "32b",
         "235b"
       ],
-      "pulls": "49.1M",
-      "pulls_num": 49100000,
+      "pulls": "49.3M",
+      "pulls_num": 49300000,
       "tags_count": 58,
       "updated_relative": "1 year ago",
       "updated_at": "Oct 10, 2025 8:18 PM UTC",
@@ -252,8 +252,8 @@
         "26b",
         "31b"
       ],
-      "pulls": "32.2M",
-      "pulls_num": 32200000,
+      "pulls": "32.3M",
+      "pulls_num": 32299999,
       "tags_count": 51,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 12, 2026 10:18 PM UTC",
@@ -285,8 +285,8 @@
         "35b",
         "122b"
       ],
-      "pulls": "31.5M",
-      "pulls_num": 31500000,
+      "pulls": "31.7M",
+      "pulls_num": 31700000,
       "tags_count": 72,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 13, 2026 5:35 PM UTC",
@@ -333,8 +333,8 @@
         "14b",
         "32b"
       ],
-      "pulls": "25.6M",
-      "pulls_num": 25600000,
+      "pulls": "25.7M",
+      "pulls_num": 25700000,
       "tags_count": 199,
       "updated_relative": "1 year ago",
       "updated_at": "May 28, 2025 1:19 AM UTC",
@@ -443,8 +443,8 @@
         "30b",
         "480b"
       ],
-      "pulls": "12.3M",
-      "pulls_num": 12300000,
+      "pulls": "12.4M",
+      "pulls_num": 12400000,
       "tags_count": 9,
       "updated_relative": "1 year ago",
       "updated_at": "Sep 23, 2025 7:14 PM UTC",
@@ -590,6 +590,33 @@
       "use_case": "Fast local / edge inference"
     },
     {
+      "name": "qwen3.6",
+      "url": "https://ollama.com/library/qwen3.6",
+      "description": "Qwen3.6 delivers substantial upgrades in agentic coding and thinking preservation than previous Qwen models.",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "sizes": [
+        "27b",
+        "35b"
+      ],
+      "pulls": "8.5M",
+      "pulls_num": 8500000,
+      "tags_count": 35,
+      "updated_relative": "1 month ago",
+      "updated_at": "Oct 30, 2026 1:31 AM UTC",
+      "categories": [
+        "vision-and-multimodal",
+        "coding-and-dev",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents",
+        "general-chat"
+      ],
+      "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
+    },
+    {
       "name": "qwen3-vl",
       "url": "https://ollama.com/library/qwen3-vl",
       "description": "The most powerful vision-language model in the Qwen model family to date.",
@@ -621,33 +648,6 @@
       "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
-      "name": "qwen3.6",
-      "url": "https://ollama.com/library/qwen3.6",
-      "description": "Qwen3.6 delivers substantial upgrades in agentic coding and thinking preservation than previous Qwen models.",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "sizes": [
-        "27b",
-        "35b"
-      ],
-      "pulls": "8.5M",
-      "pulls_num": 8500000,
-      "tags_count": 35,
-      "updated_relative": "1 month ago",
-      "updated_at": "Oct 30, 2026 1:31 AM UTC",
-      "categories": [
-        "vision-and-multimodal",
-        "coding-and-dev",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents",
-        "general-chat"
-      ],
-      "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
-    },
-    {
       "name": "phi4",
       "url": "https://ollama.com/library/phi4",
       "description": "Phi-4 is a 14B parameter, state-of-the-art open model from Microsoft.",
@@ -675,8 +675,8 @@
         "13b",
         "70b"
       ],
-      "pulls": "7.7M",
-      "pulls_num": 7700000,
+      "pulls": "7.8M",
+      "pulls_num": 7800000,
       "tags_count": 102,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 27, 2023 9:21 PM UTC",
@@ -1027,6 +1027,26 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving"
     },
     {
+      "name": "embeddinggemma",
+      "url": "https://ollama.com/library/embeddinggemma",
+      "description": "EmbeddingGemma is a 300M parameter embedding model from Google.",
+      "capabilities": [
+        "embedding"
+      ],
+      "sizes": [
+        "300m"
+      ],
+      "pulls": "3.3M",
+      "pulls_num": 3300000,
+      "tags_count": 5,
+      "updated_relative": "1 year ago",
+      "updated_at": "Sep 9, 2025 12:17 AM UTC",
+      "categories": [
+        "embeddings-and-rag"
+      ],
+      "use_case": "Semantic search & RAG embeddings"
+    },
+    {
       "name": "orca-mini",
       "url": "https://ollama.com/library/orca-mini",
       "description": "A general-purpose model ranging from 3 billion parameters to 70 billion, suitable for entry-level hardware.",
@@ -1046,26 +1066,6 @@
         "lightweight-and-edge"
       ],
       "use_case": "Fast local / edge inference"
-    },
-    {
-      "name": "embeddinggemma",
-      "url": "https://ollama.com/library/embeddinggemma",
-      "description": "EmbeddingGemma is a 300M parameter embedding model from Google.",
-      "capabilities": [
-        "embedding"
-      ],
-      "sizes": [
-        "300m"
-      ],
-      "pulls": "3.3M",
-      "pulls_num": 3300000,
-      "tags_count": 5,
-      "updated_relative": "1 year ago",
-      "updated_at": "Sep 9, 2025 12:17 AM UTC",
-      "categories": [
-        "embeddings-and-rag"
-      ],
-      "use_case": "Semantic search & RAG embeddings"
     },
     {
       "name": "snowflake-arctic-embed",
@@ -1361,8 +1361,8 @@
       "sizes": [
         "24b"
       ],
-      "pulls": "2.6M",
-      "pulls_num": 2600000,
+      "pulls": "2.7M",
+      "pulls_num": 2700000,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "Jun 20, 2025 10:59 PM UTC",
@@ -1436,6 +1436,26 @@
       "use_case": "Code generation, debugging & refactoring; Function calling & AI agents"
     },
     {
+      "name": "glm-4.7-flash",
+      "url": "https://ollama.com/library/glm-4.7-flash",
+      "description": "As the strongest model in the 30B class, GLM-4.7-Flash offers a new option for lightweight deployment that balances performance and efficiency.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [],
+      "pulls": "2.3M",
+      "pulls_num": 2300000,
+      "tags_count": 4,
+      "updated_relative": "6 months ago",
+      "updated_at": "Jun 5, 2026 4:16 PM UTC",
+      "categories": [
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
+    },
+    {
       "name": "qwq",
       "url": "https://ollama.com/library/qwq",
       "description": "QwQ is the reasoning model of the Qwen series.",
@@ -1454,26 +1474,6 @@
         "reasoning-and-thinking",
         "tool-calling-and-agents",
         "general-chat"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
-    },
-    {
-      "name": "glm-4.7-flash",
-      "url": "https://ollama.com/library/glm-4.7-flash",
-      "description": "As the strongest model in the 30B class, GLM-4.7-Flash offers a new option for lightweight deployment that balances performance and efficiency.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "2.3M",
-      "pulls_num": 2300000,
-      "tags_count": 4,
-      "updated_relative": "6 months ago",
-      "updated_at": "Jun 5, 2026 4:16 PM UTC",
-      "categories": [
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
       ],
       "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
@@ -1574,8 +1574,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "2.1M",
-      "pulls_num": 2100000,
+      "pulls": "2.2M",
+      "pulls_num": 2200000,
       "tags_count": 8,
       "updated_relative": "1 week ago",
       "updated_at": "Dec 15, 2026 7:13 PM UTC",
@@ -2649,6 +2649,30 @@
       "use_case": "Code generation, debugging & refactoring; Function calling & AI agents"
     },
     {
+      "name": "nemotron-3-nano",
+      "url": "https://ollama.com/library/nemotron-3-nano",
+      "description": "Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [
+        "4b",
+        "30b"
+      ],
+      "pulls": "1.1M",
+      "pulls_num": 1100000,
+      "tags_count": 19,
+      "updated_relative": "2 months ago",
+      "updated_at": "Oct 17, 2026 8:28 PM UTC",
+      "categories": [
+        "reasoning-and-thinking",
+        "tool-calling-and-agents",
+        "lightweight-and-edge"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
+    },
+    {
       "name": "granite3.1-dense",
       "url": "https://ollama.com/library/granite3.1-dense",
       "description": "The IBM Granite 2B and 8B models are text-only dense LLMs trained on over 12 trillion tokens of data, demonstrated significant improvements over their predecessors in performance and speed in IBM’s initial testing.",
@@ -2692,30 +2716,6 @@
         "general-chat"
       ],
       "use_case": "Image understanding, OCR & visual Q&A; Function calling & AI agents"
-    },
-    {
-      "name": "nemotron-3-nano",
-      "url": "https://ollama.com/library/nemotron-3-nano",
-      "description": "Nemotron-3-Nano is a new Standard for Efficient, Open, and Intelligent Agentic Models, now updated with a 4B parameter count model.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [
-        "4b",
-        "30b"
-      ],
-      "pulls": "1.1M",
-      "pulls_num": 1100000,
-      "tags_count": 19,
-      "updated_relative": "2 months ago",
-      "updated_at": "Oct 17, 2026 8:28 PM UTC",
-      "categories": [
-        "reasoning-and-thinking",
-        "tool-calling-and-agents",
-        "lightweight-and-edge"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "phi3.5",
@@ -2944,8 +2944,8 @@
         "9b",
         "27b"
       ],
-      "pulls": "1M",
-      "pulls_num": 1000000,
+      "pulls": "1.1M",
+      "pulls_num": 1100000,
       "tags_count": 49,
       "updated_relative": "2 years ago",
       "updated_at": "Oct 11, 2024 5:58 AM UTC",
@@ -2954,6 +2954,28 @@
         "lightweight-and-edge"
       ],
       "use_case": "Guardrails, fact-checking & content moderation; Fast local / edge inference"
+    },
+    {
+      "name": "nemotron-3.5-lightning",
+      "url": "https://ollama.com/library/nemotron-3.5-lightning",
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [
+        "30b"
+      ],
+      "pulls": "1.1M",
+      "pulls_num": 1100000,
+      "tags_count": 11,
+      "updated_relative": "2 months ago",
+      "updated_at": "Oct 16, 2026 10:27 PM UTC",
+      "categories": [
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "stable-beluga",
@@ -2974,28 +2996,6 @@
         "general-chat"
       ],
       "use_case": "General chat, Q&A & text generation"
-    },
-    {
-      "name": "nemotron-3.5-lightning",
-      "url": "https://ollama.com/library/nemotron-3.5-lightning",
-      "description": "NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [
-        "30b"
-      ],
-      "pulls": "1M",
-      "pulls_num": 1000000,
-      "tags_count": 11,
-      "updated_relative": "2 months ago",
-      "updated_at": "Oct 16, 2026 10:27 PM UTC",
-      "categories": [
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "wizardlm",
@@ -3102,8 +3102,8 @@
       "sizes": [
         "278m"
       ],
-      "pulls": "997.4K",
-      "pulls_num": 997400,
+      "pulls": "998.2K",
+      "pulls_num": 998200,
       "tags_count": 3,
       "updated_relative": "2 years ago",
       "updated_at": "Aug 7, 2024 12:05 AM UTC",
@@ -3118,8 +3118,8 @@
       "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
       "capabilities": [],
       "sizes": [],
-      "pulls": "993.8K",
-      "pulls_num": 993800,
+      "pulls": "995.1K",
+      "pulls_num": 995100,
       "tags_count": 33,
       "updated_relative": "2 years ago",
       "updated_at": "Jan 9, 2024 3:30 AM UTC",
@@ -3138,8 +3138,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "975.4K",
-      "pulls_num": 975400,
+      "pulls": "976.2K",
+      "pulls_num": 976200,
       "tags_count": 33,
       "updated_relative": "3 years ago",
       "updated_at": "Nov 4, 2023 4:20 AM UTC",
@@ -3158,8 +3158,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "971.6K",
-      "pulls_num": 971600,
+      "pulls": "973K",
+      "pulls_num": 973000,
       "tags_count": 17,
       "updated_relative": "3 years ago",
       "updated_at": "Dec 13, 2023 7:04 PM UTC",
@@ -3177,8 +3177,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "969.4K",
-      "pulls_num": 969400,
+      "pulls": "970.2K",
+      "pulls_num": 970200,
       "tags_count": 32,
       "updated_relative": "2 years ago",
       "updated_at": "Jan 17, 2024 7:53 PM UTC",
@@ -3200,8 +3200,8 @@
         "9b",
         "35b"
       ],
-      "pulls": "904K",
-      "pulls_num": 904000,
+      "pulls": "914.5K",
+      "pulls_num": 914500,
       "tags_count": 9,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 27, 2026 8:45 PM UTC",
@@ -3222,8 +3222,8 @@
       "sizes": [
         "104b"
       ],
-      "pulls": "878.2K",
-      "pulls_num": 878200,
+      "pulls": "879.1K",
+      "pulls_num": 879100,
       "tags_count": 21,
       "updated_relative": "2 years ago",
       "updated_at": "Aug 31, 2024 7:16 AM UTC",
@@ -3242,8 +3242,8 @@
         "7.8b",
         "32b"
       ],
-      "pulls": "823.9K",
-      "pulls_num": 823900,
+      "pulls": "824.6K",
+      "pulls_num": 824600,
       "tags_count": 13,
       "updated_relative": "1 year ago",
       "updated_at": "Mar 19, 2025 5:04 PM UTC",
@@ -3268,8 +3268,8 @@
       "sizes": [
         "33b"
       ],
-      "pulls": "817.5K",
-      "pulls_num": 817500,
+      "pulls": "818.9K",
+      "pulls_num": 818900,
       "tags_count": 9,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 18, 2026 9:14 PM UTC",
@@ -3293,8 +3293,8 @@
         "8b",
         "30b"
       ],
-      "pulls": "803.1K",
-      "pulls_num": 803100,
+      "pulls": "806.7K",
+      "pulls_num": 806700,
       "tags_count": 48,
       "updated_relative": "7 months ago",
       "updated_at": "May 19, 2026 9:58 PM UTC",
@@ -3313,8 +3313,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "795.5K",
-      "pulls_num": 795500,
+      "pulls": "796.9K",
+      "pulls_num": 796900,
       "tags_count": 17,
       "updated_relative": "3 years ago",
       "updated_at": "Oct 29, 2023 6:00 AM UTC",
@@ -3335,8 +3335,8 @@
       "sizes": [
         "671b"
       ],
-      "pulls": "786.9K",
-      "pulls_num": 786900,
+      "pulls": "787.6K",
+      "pulls_num": 787600,
       "tags_count": 7,
       "updated_relative": "1 year ago",
       "updated_at": "Sep 27, 2025 12:46 AM UTC",
@@ -3354,8 +3354,8 @@
       "sizes": [
         "1.1b"
       ],
-      "pulls": "782.6K",
-      "pulls_num": 782600,
+      "pulls": "783.2K",
+      "pulls_num": 783200,
       "tags_count": 18,
       "updated_relative": "2 years ago",
       "updated_at": "Jan 30, 2024 9:39 AM UTC",
@@ -3375,8 +3375,8 @@
       "sizes": [
         "4b"
       ],
-      "pulls": "773.1K",
-      "pulls_num": 773100,
+      "pulls": "773.8K",
+      "pulls_num": 773800,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 18, 2024 8:21 PM UTC",
@@ -3396,8 +3396,8 @@
       "sizes": [
         "3b"
       ],
-      "pulls": "762K",
-      "pulls_num": 762000,
+      "pulls": "763.3K",
+      "pulls_num": 763300,
       "tags_count": 3,
       "updated_relative": "1 year ago",
       "updated_at": "Nov 19, 2025 8:26 PM UTC",
@@ -3415,8 +3415,8 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "745.7K",
-      "pulls_num": 745700,
+      "pulls": "746.5K",
+      "pulls_num": 746500,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Jul 9, 2024 1:33 AM UTC",
@@ -3434,8 +3434,8 @@
         "1.5b",
         "8b"
       ],
-      "pulls": "729.4K",
-      "pulls_num": 729400,
+      "pulls": "730K",
+      "pulls_num": 730000,
       "tags_count": 9,
       "updated_relative": "2 years ago",
       "updated_at": "Nov 18, 2024 7:31 AM UTC",
@@ -3454,8 +3454,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "696.7K",
-      "pulls_num": 696700,
+      "pulls": "697.2K",
+      "pulls_num": 697200,
       "tags_count": 18,
       "updated_relative": "3 years ago",
       "updated_at": "Oct 28, 2023 3:29 PM UTC",
@@ -3474,8 +3474,8 @@
       "sizes": [
         "70b"
       ],
-      "pulls": "676K",
-      "pulls_num": 676000,
+      "pulls": "676.6K",
+      "pulls_num": 676600,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Oct 16, 2024 11:10 PM UTC",
@@ -3495,8 +3495,8 @@
         "7.8b",
         "32b"
       ],
-      "pulls": "662.1K",
-      "pulls_num": 662100,
+      "pulls": "663.1K",
+      "pulls_num": 663100,
       "tags_count": 13,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 10, 2024 8:03 AM UTC",
@@ -3514,8 +3514,8 @@
       "sizes": [
         "70b"
       ],
-      "pulls": "659.6K",
-      "pulls_num": 659600,
+      "pulls": "660.1K",
+      "pulls_num": 660100,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 9, 2024 5:16 AM UTC",
@@ -3532,8 +3532,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "648.1K",
-      "pulls_num": 648100,
+      "pulls": "648.9K",
+      "pulls_num": 648900,
       "tags_count": 19,
       "updated_relative": "3 years ago",
       "updated_at": "Oct 29, 2023 6:38 AM UTC",
@@ -3542,6 +3542,29 @@
         "general-chat"
       ],
       "use_case": "Code generation, debugging & refactoring"
+    },
+    {
+      "name": "inkling-2-mini",
+      "url": "https://ollama.com/library/inkling-2-mini",
+      "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "sizes": [],
+      "pulls": "646.1K",
+      "pulls_num": 646100,
+      "tags_count": 5,
+      "updated_relative": "1 week ago",
+      "updated_at": "Dec 15, 2026 7:12 PM UTC",
+      "categories": [
+        "vision-and-multimodal",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents",
+        "lightweight-and-edge"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
       "name": "qwen3-next",
@@ -3554,8 +3577,8 @@
       "sizes": [
         "80b"
       ],
-      "pulls": "645.3K",
-      "pulls_num": 645300,
+      "pulls": "645.9K",
+      "pulls_num": 645900,
       "tags_count": 9,
       "updated_relative": "1 year ago",
       "updated_at": "Dec 5, 2025 4:37 AM UTC",
@@ -3576,8 +3599,8 @@
       "sizes": [
         "72b"
       ],
-      "pulls": "641.5K",
-      "pulls_num": 641500,
+      "pulls": "642.3K",
+      "pulls_num": 642300,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Nov 15, 2024 11:37 PM UTC",
@@ -3587,29 +3610,6 @@
         "math-and-science"
       ],
       "use_case": "Code generation, debugging & refactoring; Function calling & AI agents; Math & scientific tasks"
-    },
-    {
-      "name": "inkling-2-mini",
-      "url": "https://ollama.com/library/inkling-2-mini",
-      "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "637.7K",
-      "pulls_num": 637700,
-      "tags_count": 5,
-      "updated_relative": "1 week ago",
-      "updated_at": "Dec 15, 2026 7:12 PM UTC",
-      "categories": [
-        "vision-and-multimodal",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents",
-        "lightweight-and-edge"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
       "name": "ornith-1.5",
@@ -3626,8 +3626,8 @@
         "122b",
         "397b"
       ],
-      "pulls": "636.9K",
-      "pulls_num": 636900,
+      "pulls": "640.9K",
+      "pulls_num": 640900,
       "tags_count": 6,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 20, 2026 1:50 PM UTC",
@@ -3646,8 +3646,8 @@
       "sizes": [
         "8x7b"
       ],
-      "pulls": "636.8K",
-      "pulls_num": 636800,
+      "pulls": "637.3K",
+      "pulls_num": 637300,
       "tags_count": 18,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 20, 2024 1:05 AM UTC",
@@ -3664,8 +3664,8 @@
       "sizes": [
         "3.8b"
       ],
-      "pulls": "618.5K",
-      "pulls_num": 618500,
+      "pulls": "619K",
+      "pulls_num": 619000,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Jul 22, 2024 11:54 PM UTC",
@@ -3683,8 +3683,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "617.2K",
-      "pulls_num": 617200,
+      "pulls": "617.7K",
+      "pulls_num": 617700,
       "tags_count": 18,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 27, 2023 8:51 PM UTC",
@@ -3701,8 +3701,8 @@
       "sizes": [
         "120b"
       ],
-      "pulls": "615K",
-      "pulls_num": 615000,
+      "pulls": "615.5K",
+      "pulls_num": 615500,
       "tags_count": 19,
       "updated_relative": "2 years ago",
       "updated_at": "Jan 11, 2024 1:25 AM UTC",
@@ -3719,8 +3719,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "612.6K",
-      "pulls_num": 612600,
+      "pulls": "613.1K",
+      "pulls_num": 613100,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Jul 16, 2024 5:04 PM UTC",
@@ -3739,8 +3739,8 @@
       "sizes": [
         "22b"
       ],
-      "pulls": "607.7K",
-      "pulls_num": 607700,
+      "pulls": "608.3K",
+      "pulls_num": 608300,
       "tags_count": 18,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 18, 2024 10:27 PM UTC",
@@ -3757,8 +3757,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "603.2K",
-      "pulls_num": 603200,
+      "pulls": "603.7K",
+      "pulls_num": 603700,
       "tags_count": 18,
       "updated_relative": "3 years ago",
       "updated_at": "Dec 5, 2023 11:59 PM UTC",
@@ -3776,8 +3776,8 @@
       "sizes": [
         "3b"
       ],
-      "pulls": "591K",
-      "pulls_num": 591000,
+      "pulls": "591.5K",
+      "pulls_num": 591500,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 27, 2023 8:51 PM UTC",
@@ -3795,8 +3795,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "590.4K",
-      "pulls_num": 590400,
+      "pulls": "590.9K",
+      "pulls_num": 590900,
       "tags_count": 18,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 29, 2023 10:06 PM UTC",
@@ -3813,8 +3813,8 @@
       "sizes": [
         "11b"
       ],
-      "pulls": "586K",
-      "pulls_num": 586000,
+      "pulls": "586.5K",
+      "pulls_num": 586500,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "May 14, 2024 1:46 AM UTC",
@@ -3831,8 +3831,8 @@
       "sizes": [
         "8x7b"
       ],
-      "pulls": "585.3K",
-      "pulls_num": 585300,
+      "pulls": "585.8K",
+      "pulls_num": 585800,
       "tags_count": 18,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 29, 2023 3:35 AM UTC",
@@ -3849,8 +3849,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "584K",
-      "pulls_num": 584000,
+      "pulls": "584.7K",
+      "pulls_num": 584700,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 18, 2024 6:29 PM UTC",
@@ -3869,8 +3869,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "581.3K",
-      "pulls_num": 581300,
+      "pulls": "583.2K",
+      "pulls_num": 583200,
       "tags_count": 2,
       "updated_relative": "4 months ago",
       "updated_at": "Aug 13, 2026 3:00 PM UTC",
@@ -3890,8 +3890,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "578.5K",
-      "pulls_num": 578500,
+      "pulls": "579.3K",
+      "pulls_num": 579300,
       "tags_count": 1,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 1, 2026 1:34 AM UTC",
@@ -3912,8 +3912,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "577.1K",
-      "pulls_num": 577100,
+      "pulls": "578.5K",
+      "pulls_num": 578500,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Jan 29, 2024 11:52 PM UTC",
@@ -3932,8 +3932,8 @@
       "sizes": [
         "70b"
       ],
-      "pulls": "569.4K",
-      "pulls_num": 569400,
+      "pulls": "569.9K",
+      "pulls_num": 569900,
       "tags_count": 17,
       "updated_relative": "2 years ago",
       "updated_at": "Jul 18, 2024 4:39 PM UTC",
@@ -3951,8 +3951,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "568.1K",
-      "pulls_num": 568100,
+      "pulls": "568.5K",
+      "pulls_num": 568500,
       "tags_count": 17,
       "updated_relative": "3 years ago",
       "updated_at": "Nov 2, 2023 10:27 PM UTC",
@@ -3960,6 +3960,30 @@
         "general-chat"
       ],
       "use_case": "General chat, Q&A & text generation"
+    },
+    {
+      "name": "muse-glimmer",
+      "url": "https://ollama.com/library/muse-glimmer",
+      "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "sizes": [
+        "30b"
+      ],
+      "pulls": "567K",
+      "pulls_num": 567000,
+      "tags_count": 15,
+      "updated_relative": "3 months ago",
+      "updated_at": "Aug 28, 2026 7:09 PM UTC",
+      "categories": [
+        "vision-and-multimodal",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
       "name": "rnj-1",
@@ -3971,8 +3995,8 @@
       "sizes": [
         "8b"
       ],
-      "pulls": "565.8K",
-      "pulls_num": 565800,
+      "pulls": "566.7K",
+      "pulls_num": 566700,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "Dec 9, 2025 7:48 AM UTC",
@@ -3992,8 +4016,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "563.9K",
-      "pulls_num": 563900,
+      "pulls": "565.3K",
+      "pulls_num": 565300,
       "tags_count": 1,
       "updated_relative": "8 months ago",
       "updated_at": "Apr 20, 2026 8:09 PM UTC",
@@ -4006,30 +4030,6 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
     },
     {
-      "name": "muse-glimmer",
-      "url": "https://ollama.com/library/muse-glimmer",
-      "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "sizes": [
-        "30b"
-      ],
-      "pulls": "563.7K",
-      "pulls_num": 563700,
-      "tags_count": 15,
-      "updated_relative": "3 months ago",
-      "updated_at": "Aug 28, 2026 7:09 PM UTC",
-      "categories": [
-        "vision-and-multimodal",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
-    },
-    {
       "name": "wizard-vicuna",
       "url": "https://ollama.com/library/wizard-vicuna",
       "description": "Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.",
@@ -4037,8 +4037,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "560.9K",
-      "pulls_num": 560900,
+      "pulls": "561.4K",
+      "pulls_num": 561400,
       "tags_count": 17,
       "updated_relative": "3 years ago",
       "updated_at": "Oct 28, 2023 7:41 PM UTC",
@@ -4055,8 +4055,8 @@
       "sizes": [
         "13b"
       ],
-      "pulls": "553.5K",
-      "pulls_num": 553500,
+      "pulls": "554K",
+      "pulls_num": 554000,
       "tags_count": 17,
       "updated_relative": "3 years ago",
       "updated_at": "Oct 29, 2023 7:52 AM UTC",
@@ -4074,8 +4074,8 @@
       "sizes": [
         "34b"
       ],
-      "pulls": "549.9K",
-      "pulls_num": 549900,
+      "pulls": "550.6K",
+      "pulls_num": 550600,
       "tags_count": 16,
       "updated_relative": "3 years ago",
       "updated_at": "Oct 29, 2023 10:48 AM UTC",
@@ -4095,8 +4095,8 @@
       "sizes": [
         "568m"
       ],
-      "pulls": "544.6K",
-      "pulls_num": 544600,
+      "pulls": "545.7K",
+      "pulls_num": 545700,
       "tags_count": 3,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 4, 2024 11:57 PM UTC",
@@ -4116,8 +4116,8 @@
         "4b",
         "27b"
       ],
-      "pulls": "543.7K",
-      "pulls_num": 543700,
+      "pulls": "545.1K",
+      "pulls_num": 545100,
       "tags_count": 9,
       "updated_relative": "8 months ago",
       "updated_at": "Apr 16, 2026 12:08 AM UTC",
@@ -4135,8 +4135,8 @@
       "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
       "capabilities": [],
       "sizes": [],
-      "pulls": "543.1K",
-      "pulls_num": 543100,
+      "pulls": "544.3K",
+      "pulls_num": 544300,
       "tags_count": 16,
       "updated_relative": "3 years ago",
       "updated_at": "Nov 17, 2023 9:54 PM UTC",
@@ -4154,8 +4154,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "529.1K",
-      "pulls_num": 529100,
+      "pulls": "530K",
+      "pulls_num": 530000,
       "tags_count": 1,
       "updated_relative": "3 months ago",
       "updated_at": "Aug 28, 2026 3:00 PM UTC",
@@ -4178,8 +4178,8 @@
         "7b",
         "32b"
       ],
-      "pulls": "525.5K",
-      "pulls_num": 525500,
+      "pulls": "526.6K",
+      "pulls_num": 526600,
       "tags_count": 15,
       "updated_relative": "1 year ago",
       "updated_at": "Dec 16, 2025 5:55 AM UTC",
@@ -4201,8 +4201,8 @@
         "2b",
         "8b"
       ],
-      "pulls": "508.3K",
-      "pulls_num": 508300,
+      "pulls": "508.9K",
+      "pulls_num": 508900,
       "tags_count": 9,
       "updated_relative": "1 year ago",
       "updated_at": "Feb 26, 2025 5:48 AM UTC",
@@ -4224,8 +4224,8 @@
         "30m",
         "278m"
       ],
-      "pulls": "484.6K",
-      "pulls_num": 484600,
+      "pulls": "485.8K",
+      "pulls_num": 485800,
       "tags_count": 6,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 18, 2024 4:11 AM UTC",
@@ -4246,8 +4246,8 @@
         "8b",
         "24b"
       ],
-      "pulls": "481.6K",
-      "pulls_num": 481600,
+      "pulls": "484.3K",
+      "pulls_num": 484300,
       "tags_count": 10,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 15, 2026 6:20 AM UTC",
@@ -4269,8 +4269,8 @@
       "sizes": [
         "128b"
       ],
-      "pulls": "466.9K",
-      "pulls_num": 466900,
+      "pulls": "467.6K",
+      "pulls_num": 467600,
       "tags_count": 5,
       "updated_relative": "7 months ago",
       "updated_at": "May 5, 2026 11:14 PM UTC",
@@ -4293,8 +4293,8 @@
       "sizes": [
         "123b"
       ],
-      "pulls": "464K",
-      "pulls_num": 464000,
+      "pulls": "465.9K",
+      "pulls_num": 465900,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "Dec 12, 2025 1:21 AM UTC",
@@ -4314,8 +4314,8 @@
         "8b",
         "20b"
       ],
-      "pulls": "463.4K",
-      "pulls_num": 463400,
+      "pulls": "464.1K",
+      "pulls_num": 464100,
       "tags_count": 13,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 4, 2024 8:10 AM UTC",
@@ -4333,8 +4333,8 @@
         "70b",
         "671b"
       ],
-      "pulls": "453.8K",
-      "pulls_num": 453800,
+      "pulls": "454.3K",
+      "pulls_num": 454300,
       "tags_count": 9,
       "updated_relative": "1 year ago",
       "updated_at": "Feb 21, 2025 3:28 PM UTC",
@@ -4342,26 +4342,6 @@
         "reasoning-and-thinking"
       ],
       "use_case": "Step-by-step reasoning & complex problem solving"
-    },
-    {
-      "name": "tulu3",
-      "url": "https://ollama.com/library/tulu3",
-      "description": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI.",
-      "capabilities": [],
-      "sizes": [
-        "8b",
-        "70b"
-      ],
-      "pulls": "449.8K",
-      "pulls_num": 449800,
-      "tags_count": 9,
-      "updated_relative": "2 years ago",
-      "updated_at": "Dec 21, 2024 3:58 AM UTC",
-      "categories": [
-        "coding-and-dev",
-        "general-chat"
-      ],
-      "use_case": "Code generation, debugging & refactoring"
     },
     {
       "name": "granite4.2",
@@ -4373,10 +4353,10 @@
         "8b",
         "30b"
       ],
-      "pulls": "447K",
-      "pulls_num": 447000,
+      "pulls": "451.4K",
+      "pulls_num": 451400,
       "tags_count": 49,
-      "updated_relative": "3 months ago",
+      "updated_relative": "4 months ago",
       "updated_at": "Aug 27, 2026 9:41 PM UTC",
       "categories": [
         "coding-and-dev",
@@ -4384,6 +4364,26 @@
         "lightweight-and-edge"
       ],
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving"
+    },
+    {
+      "name": "tulu3",
+      "url": "https://ollama.com/library/tulu3",
+      "description": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI.",
+      "capabilities": [],
+      "sizes": [
+        "8b",
+        "70b"
+      ],
+      "pulls": "450.3K",
+      "pulls_num": 450300,
+      "tags_count": 9,
+      "updated_relative": "2 years ago",
+      "updated_at": "Dec 21, 2024 3:58 AM UTC",
+      "categories": [
+        "coding-and-dev",
+        "general-chat"
+      ],
+      "use_case": "Code generation, debugging & refactoring"
     },
     {
       "name": "deepseek-v4.1-flash",
@@ -4395,8 +4395,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "438.7K",
-      "pulls_num": 438700,
+      "pulls": "443.8K",
+      "pulls_num": 443800,
       "tags_count": 5,
       "updated_relative": "1 week ago",
       "updated_at": "Dec 14, 2026 10:02 PM UTC",
@@ -4416,8 +4416,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "409.6K",
-      "pulls_num": 409600,
+      "pulls": "410.4K",
+      "pulls_num": 410400,
       "tags_count": 1,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 16, 2026 5:39 PM UTC",
@@ -4435,8 +4435,8 @@
       "sizes": [
         "132b"
       ],
-      "pulls": "408.9K",
-      "pulls_num": 408900,
+      "pulls": "409.5K",
+      "pulls_num": 409500,
       "tags_count": 7,
       "updated_relative": "2 years ago",
       "updated_at": "Apr 16, 2024 4:18 AM UTC",
@@ -4460,8 +4460,8 @@
         "570m",
         "740m"
       ],
-      "pulls": "389.2K",
-      "pulls_num": 389200,
+      "pulls": "394.1K",
+      "pulls_num": 394100,
       "tags_count": 21,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 15, 2026 5:40 AM UTC",
@@ -4480,8 +4480,8 @@
       "sizes": [
         "40b"
       ],
-      "pulls": "385.1K",
-      "pulls_num": 385100,
+      "pulls": "385.9K",
+      "pulls_num": 385900,
       "tags_count": 7,
       "updated_relative": "3 years ago",
       "updated_at": "Nov 19, 2023 1:58 PM UTC",
@@ -4500,8 +4500,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "384.7K",
-      "pulls_num": 384700,
+      "pulls": "385.7K",
+      "pulls_num": 385700,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "Jan 16, 2025 10:27 PM UTC",
@@ -4519,8 +4519,8 @@
         "2b",
         "8b"
       ],
-      "pulls": "374.6K",
-      "pulls_num": 374600,
+      "pulls": "375.1K",
+      "pulls_num": 375100,
       "tags_count": 10,
       "updated_relative": "2 years ago",
       "updated_at": "Nov 19, 2024 11:33 PM UTC",
@@ -4540,8 +4540,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "353.4K",
-      "pulls_num": 353400,
+      "pulls": "354.4K",
+      "pulls_num": 354400,
       "tags_count": 6,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 9, 2026 11:57 PM UTC",
@@ -4561,8 +4561,8 @@
       "sizes": [
         "3.8b"
       ],
-      "pulls": "352.8K",
-      "pulls_num": 352800,
+      "pulls": "353.2K",
+      "pulls_num": 353200,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "May 1, 2025 3:53 AM UTC",
@@ -4584,8 +4584,8 @@
       "sizes": [
         "32b"
       ],
-      "pulls": "347.8K",
-      "pulls_num": 347800,
+      "pulls": "348.6K",
+      "pulls_num": 348600,
       "tags_count": 10,
       "updated_relative": "1 year ago",
       "updated_at": "Dec 16, 2025 5:56 AM UTC",
@@ -4611,8 +4611,8 @@
         "9b",
         "27b"
       ],
-      "pulls": "336.2K",
-      "pulls_num": 336200,
+      "pulls": "342.2K",
+      "pulls_num": 342200,
       "tags_count": 9,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 16, 2026 2:53 PM UTC",
@@ -4632,8 +4632,8 @@
       "sizes": [
         "236b"
       ],
-      "pulls": "335.2K",
-      "pulls_num": 335200,
+      "pulls": "335.8K",
+      "pulls_num": 335800,
       "tags_count": 7,
       "updated_relative": "2 years ago",
       "updated_at": "Sep 11, 2024 7:31 PM UTC",
@@ -4653,8 +4653,8 @@
       "sizes": [
         "335m"
       ],
-      "pulls": "329.8K",
-      "pulls_num": 329800,
+      "pulls": "330.4K",
+      "pulls_num": 330400,
       "tags_count": 3,
       "updated_relative": "2 years ago",
       "updated_at": "Aug 7, 2024 12:04 AM UTC",
@@ -4673,8 +4673,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "296.5K",
-      "pulls_num": 296500,
+      "pulls": "298.5K",
+      "pulls_num": 298500,
       "tags_count": 1,
       "updated_relative": "4 months ago",
       "updated_at": "Aug 26, 2026 2:00 PM UTC",
@@ -4685,26 +4685,6 @@
         "tool-calling-and-agents"
       ],
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
-    },
-    {
-      "name": "smallthinker",
-      "url": "https://ollama.com/library/smallthinker",
-      "description": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
-      "capabilities": [],
-      "sizes": [
-        "3b"
-      ],
-      "pulls": "295.4K",
-      "pulls_num": 295400,
-      "tags_count": 5,
-      "updated_relative": "1 year ago",
-      "updated_at": "Dec 30, 2024 9:33 PM UTC",
-      "categories": [
-        "reasoning-and-thinking",
-        "lightweight-and-edge",
-        "general-chat"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Fast local / edge inference"
     },
     {
       "name": "mimo-v2.6",
@@ -4718,8 +4698,8 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "291.7K",
-      "pulls_num": 291700,
+      "pulls": "298.1K",
+      "pulls_num": 298100,
       "tags_count": 8,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 3, 2026 4:14 PM UTC",
@@ -4733,6 +4713,26 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
     },
     {
+      "name": "smallthinker",
+      "url": "https://ollama.com/library/smallthinker",
+      "description": "A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.",
+      "capabilities": [],
+      "sizes": [
+        "3b"
+      ],
+      "pulls": "295.7K",
+      "pulls_num": 295700,
+      "tags_count": 5,
+      "updated_relative": "1 year ago",
+      "updated_at": "Dec 30, 2024 9:33 PM UTC",
+      "categories": [
+        "reasoning-and-thinking",
+        "lightweight-and-edge",
+        "general-chat"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Fast local / edge inference"
+    },
+    {
       "name": "kimi-k2.7-code",
       "url": "https://ollama.com/library/kimi-k2.7-code",
       "description": "Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage.",
@@ -4742,8 +4742,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "290.8K",
-      "pulls_num": 290800,
+      "pulls": "291.6K",
+      "pulls_num": 291600,
       "tags_count": 1,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 13, 2026 12:26 AM UTC",
@@ -4765,8 +4765,8 @@
       "sizes": [
         "4b"
       ],
-      "pulls": "273K",
-      "pulls_num": 273000,
+      "pulls": "274K",
+      "pulls_num": 274000,
       "tags_count": 5,
       "updated_relative": "8 months ago",
       "updated_at": "Apr 16, 2026 12:04 AM UTC",
@@ -4778,6 +4778,32 @@
       "use_case": "Image understanding, OCR & visual Q&A; Fast local / edge inference"
     },
     {
+      "name": "d3",
+      "url": "https://ollama.com/library/d3",
+      "description": "Turn text, structured data, and images into scored choices, yes/no answers, and ratings.",
+      "capabilities": [
+        "vision",
+        "decision"
+      ],
+      "sizes": [
+        "2b",
+        "4b",
+        "9b",
+        "27b"
+      ],
+      "pulls": "273.5K",
+      "pulls_num": 273500,
+      "tags_count": 16,
+      "updated_relative": "1 month ago",
+      "updated_at": "Oct 30, 2026 2:09 AM UTC",
+      "categories": [
+        "safety-and-moderation",
+        "vision-and-multimodal",
+        "lightweight-and-edge"
+      ],
+      "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
+    },
+    {
       "name": "command-a",
       "url": "https://ollama.com/library/command-a",
       "description": "111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI",
@@ -4787,8 +4813,8 @@
       "sizes": [
         "111b"
       ],
-      "pulls": "272K",
-      "pulls_num": 272000,
+      "pulls": "272.6K",
+      "pulls_num": 272600,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "Mar 13, 2025 12:39 PM UTC",
@@ -4805,8 +4831,8 @@
       "sizes": [
         "671b"
       ],
-      "pulls": "269.7K",
-      "pulls_num": 269700,
+      "pulls": "270.3K",
+      "pulls_num": 270300,
       "tags_count": 5,
       "updated_relative": "1 year ago",
       "updated_at": "Nov 19, 2025 6:22 PM UTC",
@@ -4814,32 +4840,6 @@
         "general-chat"
       ],
       "use_case": "General chat, Q&A & text generation"
-    },
-    {
-      "name": "d3",
-      "url": "https://ollama.com/library/d3",
-      "description": "Turn text, structured data, and images into scored choices, yes/no answers, and ratings.",
-      "capabilities": [
-        "vision",
-        "decision"
-      ],
-      "sizes": [
-        "2b",
-        "4b",
-        "9b",
-        "27b"
-      ],
-      "pulls": "268.7K",
-      "pulls_num": 268700,
-      "tags_count": 16,
-      "updated_relative": "1 month ago",
-      "updated_at": "Oct 30, 2026 2:09 AM UTC",
-      "categories": [
-        "safety-and-moderation",
-        "vision-and-multimodal",
-        "lightweight-and-edge"
-      ],
-      "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
     },
     {
       "name": "tev1",
@@ -4854,8 +4854,8 @@
         "0.8b",
         "4b"
       ],
-      "pulls": "266.9K",
-      "pulls_num": 266900,
+      "pulls": "270.1K",
+      "pulls_num": 270100,
       "tags_count": 13,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 14, 2026 2:24 AM UTC",
@@ -4877,8 +4877,8 @@
       "sizes": [
         "270m"
       ],
-      "pulls": "261.6K",
-      "pulls_num": 261600,
+      "pulls": "262.8K",
+      "pulls_num": 262800,
       "tags_count": 4,
       "updated_relative": "1 year ago",
       "updated_at": "Dec 18, 2025 7:03 AM UTC",
@@ -4900,8 +4900,8 @@
       "sizes": [
         "65b"
       ],
-      "pulls": "249K",
-      "pulls_num": 249000,
+      "pulls": "251.2K",
+      "pulls_num": 251200,
       "tags_count": 7,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 9, 2026 11:18 PM UTC",
@@ -4920,8 +4920,8 @@
       "sizes": [
         "7b"
       ],
-      "pulls": "245.6K",
-      "pulls_num": 245600,
+      "pulls": "245.9K",
+      "pulls_num": 245900,
       "tags_count": 5,
       "updated_relative": "2 years ago",
       "updated_at": "Dec 4, 2024 8:14 AM UTC",
@@ -4939,8 +4939,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "237.4K",
-      "pulls_num": 237400,
+      "pulls": "238.9K",
+      "pulls_num": 238900,
       "tags_count": 8,
       "updated_relative": "3 months ago",
       "updated_at": "Aug 28, 2026 6:53 PM UTC",
@@ -4949,26 +4949,6 @@
         "tool-calling-and-agents"
       ],
       "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
-    },
-    {
-      "name": "command-r7b-arabic",
-      "url": "https://ollama.com/library/command-r7b-arabic",
-      "description": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
-      "capabilities": [
-        "tools"
-      ],
-      "sizes": [
-        "7b"
-      ],
-      "pulls": "228.2K",
-      "pulls_num": 228200,
-      "tags_count": 5,
-      "updated_relative": "1 year ago",
-      "updated_at": "Feb 28, 2025 9:28 PM UTC",
-      "categories": [
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Function calling & AI agents"
     },
     {
       "name": "nemotron-cascade-2",
@@ -4981,8 +4961,8 @@
       "sizes": [
         "30b"
       ],
-      "pulls": "227.9K",
-      "pulls_num": 227900,
+      "pulls": "229.8K",
+      "pulls_num": 229800,
       "tags_count": 9,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 19, 2026 2:20 AM UTC",
@@ -4998,8 +4978,8 @@
       "description": "Phonon is Gradium's text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
       "capabilities": [],
       "sizes": [],
-      "pulls": "226.2K",
-      "pulls_num": 226200,
+      "pulls": "228.6K",
+      "pulls_num": 228600,
       "tags_count": 14,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 24, 2026 5:45 PM UTC",
@@ -5008,6 +4988,26 @@
         "general-chat"
       ],
       "use_case": "Audio & speech processing"
+    },
+    {
+      "name": "command-r7b-arabic",
+      "url": "https://ollama.com/library/command-r7b-arabic",
+      "description": "A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.",
+      "capabilities": [
+        "tools"
+      ],
+      "sizes": [
+        "7b"
+      ],
+      "pulls": "228.5K",
+      "pulls_num": 228500,
+      "tags_count": 5,
+      "updated_relative": "1 year ago",
+      "updated_at": "Feb 28, 2025 9:28 PM UTC",
+      "categories": [
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Function calling & AI agents"
     },
     {
       "name": "clef",
@@ -5020,8 +5020,8 @@
       "sizes": [
         "27b"
       ],
-      "pulls": "205.5K",
-      "pulls_num": 205500,
+      "pulls": "208.6K",
+      "pulls_num": 208600,
       "tags_count": 9,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 14, 2026 2:23 AM UTC",
@@ -5030,27 +5030,6 @@
         "vision-and-multimodal"
       ],
       "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
-    },
-    {
-      "name": "laguna-xs-2.1",
-      "url": "https://ollama.com/library/laguna-xs-2.1",
-      "description": "Laguna XS 2.1 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "204.2K",
-      "pulls_num": 204200,
-      "tags_count": 7,
-      "updated_relative": "3 months ago",
-      "updated_at": "Aug 31, 2026 8:58 PM UTC",
-      "categories": [
-        "coding-and-dev",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "lfm3",
@@ -5063,8 +5042,8 @@
       "sizes": [
         "1.7b"
       ],
-      "pulls": "202.2K",
-      "pulls_num": 202200,
+      "pulls": "205.8K",
+      "pulls_num": 205800,
       "tags_count": 9,
       "updated_relative": "1 month ago",
       "updated_at": "Oct 29, 2026 1:43 AM UTC",
@@ -5074,6 +5053,27 @@
         "lightweight-and-edge"
       ],
       "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
+    },
+    {
+      "name": "laguna-xs-2.1",
+      "url": "https://ollama.com/library/laguna-xs-2.1",
+      "description": "Laguna XS 2.1 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [],
+      "pulls": "205.6K",
+      "pulls_num": 205600,
+      "tags_count": 7,
+      "updated_relative": "3 months ago",
+      "updated_at": "Aug 31, 2026 8:58 PM UTC",
+      "categories": [
+        "coding-and-dev",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "gpt-oss-safeguard",
@@ -5087,8 +5087,8 @@
         "20b",
         "120b"
       ],
-      "pulls": "200K",
-      "pulls_num": 200000,
+      "pulls": "200.4K",
+      "pulls_num": 200400,
       "tags_count": 3,
       "updated_relative": "1 year ago",
       "updated_at": "Oct 29, 2025 2:04 AM UTC",
@@ -5098,26 +5098,6 @@
         "tool-calling-and-agents"
       ],
       "use_case": "Guardrails, fact-checking & content moderation; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
-    },
-    {
-      "name": "nemotron-3-ultra",
-      "url": "https://ollama.com/library/nemotron-3-ultra",
-      "description": "NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "181.3K",
-      "pulls_num": 181300,
-      "tags_count": 1,
-      "updated_relative": "6 months ago",
-      "updated_at": "Jun 4, 2026 12:00 AM UTC",
-      "categories": [
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "nemotron-3.5-bolt",
@@ -5133,8 +5113,8 @@
         "e2b",
         "e4b"
       ],
-      "pulls": "179.7K",
-      "pulls_num": 179700,
+      "pulls": "183.9K",
+      "pulls_num": 183900,
       "tags_count": 17,
       "updated_relative": "1 week ago",
       "updated_at": "Dec 15, 2026 12:59 AM UTC",
@@ -5148,6 +5128,26 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
     },
     {
+      "name": "nemotron-3-ultra",
+      "url": "https://ollama.com/library/nemotron-3-ultra",
+      "description": "NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [],
+      "pulls": "182.2K",
+      "pulls_num": 182200,
+      "tags_count": 1,
+      "updated_relative": "6 months ago",
+      "updated_at": "Jun 4, 2026 12:00 AM UTC",
+      "categories": [
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
+    },
+    {
       "name": "d1",
       "url": "https://ollama.com/library/d1",
       "description": "d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B",
@@ -5159,8 +5159,8 @@
         "2b",
         "3b"
       ],
-      "pulls": "173.4K",
-      "pulls_num": 173400,
+      "pulls": "175.5K",
+      "pulls_num": 175500,
       "tags_count": 7,
       "updated_relative": "1 month ago",
       "updated_at": "Oct 27, 2026 4:56 PM UTC",
@@ -5183,8 +5183,8 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "171.1K",
-      "pulls_num": 171100,
+      "pulls": "173.5K",
+      "pulls_num": 173500,
       "tags_count": 8,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 14, 2026 2:23 AM UTC",
@@ -5206,8 +5206,8 @@
       "sizes": [
         "40b"
       ],
-      "pulls": "168.3K",
-      "pulls_num": 168300,
+      "pulls": "170.3K",
+      "pulls_num": 170300,
       "tags_count": 7,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 22, 2026 7:36 PM UTC",
@@ -5229,8 +5229,8 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "161.2K",
-      "pulls_num": 161200,
+      "pulls": "163.2K",
+      "pulls_num": 163200,
       "tags_count": 5,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 14, 2026 2:23 AM UTC",
@@ -5250,8 +5250,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "160.8K",
-      "pulls_num": 160800,
+      "pulls": "162K",
+      "pulls_num": 162000,
       "tags_count": 5,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 13, 2026 2:56 AM UTC",
@@ -5271,8 +5271,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "148K",
-      "pulls_num": 148000,
+      "pulls": "148.8K",
+      "pulls_num": 148800,
       "tags_count": 1,
       "updated_relative": "5 months ago",
       "updated_at": "Jul 27, 2026 3:53 PM UTC",
@@ -5293,8 +5293,8 @@
       "sizes": [
         "1b"
       ],
-      "pulls": "146.8K",
-      "pulls_num": 146800,
+      "pulls": "148.2K",
+      "pulls_num": 148200,
       "tags_count": 13,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 2, 2026 7:54 AM UTC",
@@ -5316,8 +5316,8 @@
         "9b",
         "35b"
       ],
-      "pulls": "144.3K",
-      "pulls_num": 144300,
+      "pulls": "147K",
+      "pulls_num": 147000,
       "tags_count": 11,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 4, 2026 11:26 PM UTC",
@@ -5326,6 +5326,28 @@
         "vision-and-multimodal"
       ],
       "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
+    },
+    {
+      "name": "molmo3",
+      "url": "https://ollama.com/library/molmo3",
+      "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+      "capabilities": [
+        "vision"
+      ],
+      "sizes": [
+        "4b",
+        "8b"
+      ],
+      "pulls": "143.6K",
+      "pulls_num": 143600,
+      "tags_count": 7,
+      "updated_relative": "3 weeks ago",
+      "updated_at": "Dec 3, 2026 8:55 PM UTC",
+      "categories": [
+        "vision-and-multimodal",
+        "lightweight-and-edge"
+      ],
+      "use_case": "Image understanding, OCR & visual Q&A; Fast local / edge inference"
     },
     {
       "name": "d1-omni",
@@ -5340,8 +5362,8 @@
         "600m",
         "2b"
       ],
-      "pulls": "141.4K",
-      "pulls_num": 141400,
+      "pulls": "143.5K",
+      "pulls_num": 143500,
       "tags_count": 8,
       "updated_relative": "1 month ago",
       "updated_at": "Oct 27, 2026 4:56 PM UTC",
@@ -5352,53 +5374,6 @@
         "lightweight-and-edge"
       ],
       "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A; Audio & speech processing"
-    },
-    {
-      "name": "molmo3",
-      "url": "https://ollama.com/library/molmo3",
-      "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
-      "capabilities": [
-        "vision"
-      ],
-      "sizes": [
-        "4b",
-        "8b"
-      ],
-      "pulls": "141.4K",
-      "pulls_num": 141400,
-      "tags_count": 7,
-      "updated_relative": "3 weeks ago",
-      "updated_at": "Dec 3, 2026 8:55 PM UTC",
-      "categories": [
-        "vision-and-multimodal",
-        "lightweight-and-edge"
-      ],
-      "use_case": "Image understanding, OCR & visual Q&A; Fast local / edge inference"
-    },
-    {
-      "name": "lfm3-omni",
-      "url": "https://ollama.com/library/lfm3-omni",
-      "description": "a single end-to-end model that understands text, images, video and audio, and answers in text and speech",
-      "capabilities": [
-        "vision",
-        "tools",
-        "audio"
-      ],
-      "sizes": [
-        "2b"
-      ],
-      "pulls": "138.6K",
-      "pulls_num": 138600,
-      "tags_count": 8,
-      "updated_relative": "1 month ago",
-      "updated_at": "Oct 29, 2026 1:59 AM UTC",
-      "categories": [
-        "audio-and-speech",
-        "vision-and-multimodal",
-        "tool-calling-and-agents",
-        "lightweight-and-edge"
-      ],
-      "use_case": "Image understanding, OCR & visual Q&A; Audio & speech processing; Function calling & AI agents"
     },
     {
       "name": "muse-glimmer-1.5",
@@ -5412,10 +5387,10 @@
       "sizes": [
         "30b"
       ],
-      "pulls": "123.9K",
-      "pulls_num": 123900,
+      "pulls": "143.1K",
+      "pulls_num": 143100,
       "tags_count": 6,
-      "updated_relative": "5 days ago",
+      "updated_relative": "6 days ago",
       "updated_at": "Dec 19, 2026 8:04 AM UTC",
       "categories": [
         "vision-and-multimodal",
@@ -5426,6 +5401,31 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
     },
     {
+      "name": "lfm3-omni",
+      "url": "https://ollama.com/library/lfm3-omni",
+      "description": "a single end-to-end model that understands text, images, video and audio, and answers in text and speech",
+      "capabilities": [
+        "vision",
+        "tools",
+        "audio"
+      ],
+      "sizes": [
+        "2b"
+      ],
+      "pulls": "140.8K",
+      "pulls_num": 140800,
+      "tags_count": 8,
+      "updated_relative": "1 month ago",
+      "updated_at": "Oct 29, 2026 1:59 AM UTC",
+      "categories": [
+        "audio-and-speech",
+        "vision-and-multimodal",
+        "tool-calling-and-agents",
+        "lightweight-and-edge"
+      ],
+      "use_case": "Image understanding, OCR & visual Q&A; Audio & speech processing; Function calling & AI agents"
+    },
+    {
       "name": "north-mini-code-1.0",
       "url": "https://ollama.com/library/north-mini-code-1.0",
       "description": "North Mini Code is Cohere's first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering.",
@@ -5434,8 +5434,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "123.1K",
-      "pulls_num": 123100,
+      "pulls": "124.4K",
+      "pulls_num": 124400,
       "tags_count": 7,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 18, 2026 1:39 AM UTC",
@@ -5459,8 +5459,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "117.8K",
-      "pulls_num": 117800,
+      "pulls": "120K",
+      "pulls_num": 120000,
       "tags_count": 9,
       "updated_relative": "1 month ago",
       "updated_at": "Oct 29, 2026 1:50 AM UTC",
@@ -5482,8 +5482,8 @@
       "sizes": [
         "8b"
       ],
-      "pulls": "113.2K",
-      "pulls_num": 113200,
+      "pulls": "114.4K",
+      "pulls_num": 114400,
       "tags_count": 13,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 2, 2026 8:02 AM UTC",
@@ -5494,6 +5494,34 @@
       "use_case": "Image understanding, OCR & visual Q&A; Fast local / edge inference"
     },
     {
+      "name": "medgemma2",
+      "url": "https://ollama.com/library/medgemma2",
+      "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking",
+        "audio"
+      ],
+      "sizes": [
+        "e4b",
+        "26b"
+      ],
+      "pulls": "102.5K",
+      "pulls_num": 102500,
+      "tags_count": 18,
+      "updated_relative": "3 weeks ago",
+      "updated_at": "Dec 3, 2026 7:01 AM UTC",
+      "categories": [
+        "audio-and-speech",
+        "vision-and-multimodal",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents",
+        "general-chat"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Audio & speech processing"
+    },
+    {
       "name": "beam",
       "url": "https://ollama.com/library/beam",
       "description": "Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage.",
@@ -5502,8 +5530,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "100.6K",
-      "pulls_num": 100600,
+      "pulls": "101.3K",
+      "pulls_num": 101300,
       "tags_count": 1,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 16, 2026 1:00 PM UTC",
@@ -5513,28 +5541,6 @@
         "tool-calling-and-agents"
       ],
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
-    },
-    {
-      "name": "pplx-decider",
-      "url": "https://ollama.com/library/pplx-decider",
-      "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
-      "capabilities": [
-        "vision",
-        "decision"
-      ],
-      "sizes": [
-        "27b"
-      ],
-      "pulls": "99.6K",
-      "pulls_num": 99600,
-      "tags_count": 6,
-      "updated_relative": "2 months ago",
-      "updated_at": "Oct 17, 2026 10:30 PM UTC",
-      "categories": [
-        "safety-and-moderation",
-        "vision-and-multimodal"
-      ],
-      "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
     },
     {
       "name": "pplx-decider-flash",
@@ -5547,8 +5553,8 @@
       "sizes": [
         "4b"
       ],
-      "pulls": "99.5K",
-      "pulls_num": 99500,
+      "pulls": "101.3K",
+      "pulls_num": 101300,
       "tags_count": 5,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 3, 2026 8:39 PM UTC",
@@ -5571,8 +5577,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "99.4K",
-      "pulls_num": 99400,
+      "pulls": "101.2K",
+      "pulls_num": 101200,
       "tags_count": 8,
       "updated_relative": "1 month ago",
       "updated_at": "Oct 29, 2026 1:55 AM UTC",
@@ -5585,32 +5591,26 @@
       "use_case": "Image understanding, OCR & visual Q&A; Audio & speech processing; Function calling & AI agents"
     },
     {
-      "name": "medgemma2",
-      "url": "https://ollama.com/library/medgemma2",
-      "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+      "name": "pplx-decider",
+      "url": "https://ollama.com/library/pplx-decider",
+      "description": "pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B",
       "capabilities": [
         "vision",
-        "tools",
-        "thinking",
-        "audio"
+        "decision"
       ],
       "sizes": [
-        "e4b",
-        "26b"
+        "27b"
       ],
-      "pulls": "97.9K",
-      "pulls_num": 97900,
-      "tags_count": 18,
-      "updated_relative": "3 weeks ago",
-      "updated_at": "Dec 3, 2026 7:01 AM UTC",
+      "pulls": "100.9K",
+      "pulls_num": 100900,
+      "tags_count": 6,
+      "updated_relative": "2 months ago",
+      "updated_at": "Oct 17, 2026 10:30 PM UTC",
       "categories": [
-        "audio-and-speech",
-        "vision-and-multimodal",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents",
-        "general-chat"
+        "safety-and-moderation",
+        "vision-and-multimodal"
       ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Audio & speech processing"
+      "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
     },
     {
       "name": "nemotron-3.5-super",
@@ -5624,10 +5624,10 @@
       "sizes": [
         "120b"
       ],
-      "pulls": "91.8K",
-      "pulls_num": 91800,
+      "pulls": "93.8K",
+      "pulls_num": 93800,
       "tags_count": 10,
-      "updated_relative": "3 days ago",
+      "updated_relative": "4 days ago",
       "updated_at": "Dec 21, 2026 5:00 PM UTC",
       "categories": [
         "vision-and-multimodal",
@@ -5645,8 +5645,8 @@
         "decision"
       ],
       "sizes": [],
-      "pulls": "86.9K",
-      "pulls_num": 86900,
+      "pulls": "89K",
+      "pulls_num": 89000,
       "tags_count": 16,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 17, 2026 10:28 PM UTC",
@@ -5664,8 +5664,8 @@
         "decision"
       ],
       "sizes": [],
-      "pulls": "84.1K",
-      "pulls_num": 84100,
+      "pulls": "86K",
+      "pulls_num": 86000,
       "tags_count": 7,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 16, 2026 4:16 PM UTC",
@@ -5685,8 +5685,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "79.6K",
-      "pulls_num": 79600,
+      "pulls": "80.4K",
+      "pulls_num": 80400,
       "tags_count": 1,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 19, 2026 4:00 PM UTC",
@@ -5710,8 +5710,8 @@
       "sizes": [
         "8b"
       ],
-      "pulls": "78K",
-      "pulls_num": 78000,
+      "pulls": "78.9K",
+      "pulls_num": 78900,
       "tags_count": 16,
       "updated_relative": "6 months ago",
       "updated_at": "Jun 10, 2026 9:07 PM UTC",
@@ -5732,8 +5732,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "76.6K",
-      "pulls_num": 76600,
+      "pulls": "77.7K",
+      "pulls_num": 77700,
       "tags_count": 1,
       "updated_relative": "3 weeks ago",
       "updated_at": "Dec 1, 2026 4:00 PM UTC",
@@ -5753,8 +5753,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "74K",
-      "pulls_num": 74000,
+      "pulls": "75.1K",
+      "pulls_num": 75100,
       "tags_count": 7,
       "updated_relative": "5 months ago",
       "updated_at": "Jul 25, 2026 6:19 PM UTC",
@@ -5777,8 +5777,8 @@
       "sizes": [
         "9b"
       ],
-      "pulls": "72K",
-      "pulls_num": 72000,
+      "pulls": "73.7K",
+      "pulls_num": 73700,
       "tags_count": 8,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 13, 2026 12:39 AM UTC",
@@ -5799,8 +5799,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "65.5K",
-      "pulls_num": 65500,
+      "pulls": "66.7K",
+      "pulls_num": 66700,
       "tags_count": 1,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 4, 2026 4:00 PM UTC",
@@ -5822,8 +5822,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "61K",
-      "pulls_num": 61000,
+      "pulls": "61.9K",
+      "pulls_num": 61900,
       "tags_count": 1,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 6, 2026 1:00 PM UTC",
@@ -5844,8 +5844,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "55.1K",
-      "pulls_num": 55100,
+      "pulls": "58.2K",
+      "pulls_num": 58200,
       "tags_count": 7,
       "updated_relative": "3 weeks ago",
       "updated_at": "Dec 2, 2026 3:25 PM UTC",
@@ -5857,6 +5857,48 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
+      "name": "mistral-5-nano",
+      "url": "https://ollama.com/library/mistral-5-nano",
+      "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [],
+      "pulls": "50.8K",
+      "pulls_num": 50800,
+      "tags_count": 7,
+      "updated_relative": "1 week ago",
+      "updated_at": "Dec 19, 2026 12:33 AM UTC",
+      "categories": [
+        "reasoning-and-thinking",
+        "tool-calling-and-agents",
+        "lightweight-and-edge",
+        "general-chat"
+      ],
+      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
+    },
+    {
+      "name": "nemotron-3.5-decision",
+      "url": "https://ollama.com/library/nemotron-3.5-decision",
+      "description": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+      "capabilities": [
+        "decision"
+      ],
+      "sizes": [
+        "8b"
+      ],
+      "pulls": "46K",
+      "pulls_num": 46000,
+      "tags_count": 6,
+      "updated_relative": "1 week ago",
+      "updated_at": "Dec 16, 2026 7:37 PM UTC",
+      "categories": [
+        "safety-and-moderation"
+      ],
+      "use_case": "Guardrails, fact-checking & content moderation"
+    },
+    {
       "name": "muse-spark-open",
       "url": "https://ollama.com/library/muse-spark-open",
       "description": "Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.",
@@ -5866,8 +5908,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "43.9K",
-      "pulls_num": 43900,
+      "pulls": "44.6K",
+      "pulls_num": 44600,
       "tags_count": 1,
       "updated_relative": "2 months ago",
       "updated_at": "Oct 15, 2026 9:00 AM UTC",
@@ -5880,48 +5922,6 @@
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
     },
     {
-      "name": "nemotron-3.5-decision",
-      "url": "https://ollama.com/library/nemotron-3.5-decision",
-      "description": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
-      "capabilities": [
-        "decision"
-      ],
-      "sizes": [
-        "8b"
-      ],
-      "pulls": "43.7K",
-      "pulls_num": 43700,
-      "tags_count": 6,
-      "updated_relative": "1 week ago",
-      "updated_at": "Dec 16, 2026 7:37 PM UTC",
-      "categories": [
-        "safety-and-moderation"
-      ],
-      "use_case": "Guardrails, fact-checking & content moderation"
-    },
-    {
-      "name": "mistral-5-nano",
-      "url": "https://ollama.com/library/mistral-5-nano",
-      "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "38.2K",
-      "pulls_num": 38200,
-      "tags_count": 7,
-      "updated_relative": "6 days ago",
-      "updated_at": "Dec 19, 2026 12:33 AM UTC",
-      "categories": [
-        "reasoning-and-thinking",
-        "tool-calling-and-agents",
-        "lightweight-and-edge",
-        "general-chat"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Function calling & AI agents"
-    },
-    {
       "name": "inkling-2-small",
       "url": "https://ollama.com/library/inkling-2-small",
       "description": "594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.",
@@ -5931,10 +5931,10 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "35.8K",
-      "pulls_num": 35800,
+      "pulls": "37.2K",
+      "pulls_num": 37200,
       "tags_count": 4,
-      "updated_relative": "6 days ago",
+      "updated_relative": "1 week ago",
       "updated_at": "Dec 19, 2026 12:26 AM UTC",
       "categories": [
         "vision-and-multimodal",
@@ -5943,28 +5943,6 @@
         "tool-calling-and-agents"
       ],
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
-    },
-    {
-      "name": "mimo-v2.6-flash",
-      "url": "https://ollama.com/library/mimo-v2.6-flash",
-      "description": "Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "30.8K",
-      "pulls_num": 30800,
-      "tags_count": 1,
-      "updated_relative": "3 months ago",
-      "updated_at": "Sep 22, 2026 4:00 PM UTC",
-      "categories": [
-        "vision-and-multimodal",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
       "name": "molmoweb2",
@@ -5979,8 +5957,8 @@
         "9b",
         "27b"
       ],
-      "pulls": "29.4K",
-      "pulls_num": 29400,
+      "pulls": "33.1K",
+      "pulls_num": 33100,
       "tags_count": 21,
       "updated_relative": "1 week ago",
       "updated_at": "Dec 17, 2026 11:05 PM UTC",
@@ -5991,17 +5969,37 @@
       "use_case": "Image understanding, OCR & visual Q&A; Fast local / edge inference"
     },
     {
-      "name": "mimo-v2.6-pro",
-      "url": "https://ollama.com/library/mimo-v2.6-pro",
-      "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
+      "name": "clef-2",
+      "url": "https://ollama.com/library/clef-2",
+      "description": "Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+      "capabilities": [
+        "vision",
+        "decision"
+      ],
+      "sizes": [],
+      "pulls": "32.8K",
+      "pulls_num": 32800,
+      "tags_count": 9,
+      "updated_relative": "1 week ago",
+      "updated_at": "Dec 17, 2026 5:54 PM UTC",
+      "categories": [
+        "safety-and-moderation",
+        "vision-and-multimodal"
+      ],
+      "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
+    },
+    {
+      "name": "mimo-v2.6-flash",
+      "url": "https://ollama.com/library/mimo-v2.6-flash",
+      "description": "Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context.",
       "capabilities": [
         "vision",
         "tools",
         "thinking"
       ],
       "sizes": [],
-      "pulls": "29.2K",
-      "pulls_num": 29200,
+      "pulls": "31.5K",
+      "pulls_num": 31500,
       "tags_count": 1,
       "updated_relative": "3 months ago",
       "updated_at": "Sep 22, 2026 4:00 PM UTC",
@@ -6013,24 +6011,26 @@
       "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
-      "name": "clef-2",
-      "url": "https://ollama.com/library/clef-2",
-      "description": "Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+      "name": "mimo-v2.6-pro",
+      "url": "https://ollama.com/library/mimo-v2.6-pro",
+      "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
       "capabilities": [
         "vision",
-        "decision"
+        "tools",
+        "thinking"
       ],
       "sizes": [],
-      "pulls": "28.7K",
-      "pulls_num": 28700,
-      "tags_count": 9,
-      "updated_relative": "1 week ago",
-      "updated_at": "Dec 17, 2026 5:54 PM UTC",
+      "pulls": "29.9K",
+      "pulls_num": 29900,
+      "tags_count": 1,
+      "updated_relative": "3 months ago",
+      "updated_at": "Sep 22, 2026 4:00 PM UTC",
       "categories": [
-        "safety-and-moderation",
-        "vision-and-multimodal"
+        "vision-and-multimodal",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
       ],
-      "use_case": "Guardrails, fact-checking & content moderation; Image understanding, OCR & visual Q&A"
+      "use_case": "Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A; Function calling & AI agents"
     },
     {
       "name": "hy4",
@@ -6042,8 +6042,8 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "23.5K",
-      "pulls_num": 23500,
+      "pulls": "24.3K",
+      "pulls_num": 24300,
       "tags_count": 1,
       "updated_relative": "1 month ago",
       "updated_at": "Nov 19, 2026 11:00 PM UTC",
@@ -6054,27 +6054,6 @@
         "tool-calling-and-agents"
       ],
       "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Image understanding, OCR & visual Q&A"
-    },
-    {
-      "name": "ergo",
-      "url": "https://ollama.com/library/ergo",
-      "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
-      "capabilities": [
-        "tools",
-        "thinking"
-      ],
-      "sizes": [],
-      "pulls": "19.7K",
-      "pulls_num": 19700,
-      "tags_count": 1,
-      "updated_relative": "3 weeks ago",
-      "updated_at": "Dec 1, 2026 5:00 PM UTC",
-      "categories": [
-        "coding-and-dev",
-        "reasoning-and-thinking",
-        "tool-calling-and-agents"
-      ],
-      "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
     },
     {
       "name": "embeddinggemma-biomed",
@@ -6088,8 +6067,8 @@
       "sizes": [
         "740m"
       ],
-      "pulls": "18.9K",
-      "pulls_num": 18900,
+      "pulls": "21.3K",
+      "pulls_num": 21300,
       "tags_count": 9,
       "updated_relative": "1 week ago",
       "updated_at": "Dec 15, 2026 11:16 PM UTC",
@@ -6102,6 +6081,27 @@
       "use_case": "Semantic search & RAG embeddings; Image understanding, OCR & visual Q&A; Audio & speech processing"
     },
     {
+      "name": "ergo",
+      "url": "https://ollama.com/library/ergo",
+      "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+      "capabilities": [
+        "tools",
+        "thinking"
+      ],
+      "sizes": [],
+      "pulls": "20.5K",
+      "pulls_num": 20500,
+      "tags_count": 1,
+      "updated_relative": "3 weeks ago",
+      "updated_at": "Dec 1, 2026 5:00 PM UTC",
+      "categories": [
+        "coding-and-dev",
+        "reasoning-and-thinking",
+        "tool-calling-and-agents"
+      ],
+      "use_case": "Code generation, debugging & refactoring; Step-by-step reasoning & complex problem solving; Function calling & AI agents"
+    },
+    {
       "name": "mistral-5-flash",
       "url": "https://ollama.com/library/mistral-5-flash",
       "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input.",
@@ -6110,10 +6110,10 @@
         "thinking"
       ],
       "sizes": [],
-      "pulls": "15K",
-      "pulls_num": 15000,
+      "pulls": "18.1K",
+      "pulls_num": 18100,
       "tags_count": 7,
-      "updated_relative": "6 days ago",
+      "updated_relative": "1 week ago",
       "updated_at": "Dec 19, 2026 12:26 AM UTC",
       "categories": [
         "coding-and-dev",
@@ -6134,8 +6134,8 @@
       "sizes": [
         "2b"
       ],
-      "pulls": "14.4K",
-      "pulls_num": 14400,
+      "pulls": "16.4K",
+      "pulls_num": 16400,
       "tags_count": 4,
       "updated_relative": "1 week ago",
       "updated_at": "Dec 14, 2026 11:57 PM UTC",
